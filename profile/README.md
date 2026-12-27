@@ -15,11 +15,11 @@ Free mod tools, fixes and setups for heavily modded games. Everything here start
 <p align="center">
   <a href="https://github.com/Loveless-Gaming/loveless-console"><img src="readme/tile-console.png" width="32%" alt="Loveless Mod Console: logs and crashes for 18 modded PC games"></a>
   <a href="https://github.com/Loveless-Gaming/loveless-vein-manager"><img src="readme/tile-vein-manager.png" width="32%" alt="Loveless VEIN Manager: a mod manager made only for VEIN"></a>
-  <a href="https://github.com/ResurexXxion/loveless-mod-fixes"><img src="readme/tile-mod-fixes.png" width="32%" alt="Loveless Mod Fixes: fixes, configs and the KCD2 merge builder"></a>
+  <a href="https://github.com/LovelessGamer/loveless-mod-fixes"><img src="readme/tile-mod-fixes.png" width="32%" alt="Loveless Mod Fixes: fixes, configs and the KCD2 merge builder"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ResurexXxion/solclient"><img src="readme/tile-solclient.png" width="32%" alt="SolClient: an add-on for the official Furcadia client"></a>
+  <a href="https://github.com/LovelessGamer/solclient"><img src="readme/tile-solclient.png" width="32%" alt="SolClient: an add-on for the official Furcadia client"></a>
   <a href="https://apocrypha.guide"><img src="readme/tile-apocrypha.png" width="32%" alt="Apocrypha: the LoreRim database"></a>
   <a href="https://veindb.com"><img src="readme/tile-veindb.png" width="32%" alt="VeinDB: the VEIN database"></a>
 </p>
