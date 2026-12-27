@@ -36,6 +36,6 @@ Ask in the [Loveless Gaming Discord](https://discord.gg/qcmgVa2Fx6). Every downl
 
 Everything is free to use. Please don't re-upload or modify the downloads, except [Apocrypha Setup](https://github.com/Loveless-Gaming/apocrypha-setup), which is open source (GPL-3.0). The tools are made with AI assistance (Claude), and the art was made in Google Gemini. They are fan-made: none of them is made or endorsed by the makers of the games.
 
-[YouTube](https://www.youtube.com/@lovelesskuno) · [Twitch](https://www.twitch.tv/resurexxxion) · [Nexus Mods](https://www.nexusmods.com/profile/ResurexXxion) · [Ko-fi](https://ko-fi.com/lovelessgaming)
+[YouTube](https://www.youtube.com/@LovelessGaming) · [Twitch](https://www.twitch.tv/resurexxxion) · [Nexus Mods](https://www.nexusmods.com/profile/LovelessGaming) · [Ko-fi](https://ko-fi.com/lovelessgaming)
 
 <p align="center"><a href="https://lovelessgaming.com"><img src="readme/footer.png" width="100%" alt="lovelessgaming.com"></a></p>
