@@ -34,7 +34,7 @@ Ask in the [Loveless Gaming Discord](https://discord.gg/qcmgVa2Fx6). Every downl
 
 ## <img src="readme/ico-heart.png" width="28" alt=""> Good to know
 
-Everything is free to use. Please don't re-upload or modify the downloads. The tools are made with AI assistance (Claude), and the art was made in Google Gemini. They are fan-made: none of them is made or endorsed by the makers of the games.
+Everything is free to use. Please don't re-upload or modify the downloads, except [Apocrypha Setup](https://github.com/Loveless-Gaming/apocrypha-setup), which is open source (GPL-3.0). The tools are made with AI assistance (Claude), and the art was made in Google Gemini. They are fan-made: none of them is made or endorsed by the makers of the games.
 
 [YouTube](https://www.youtube.com/@lovelesskuno) · [Twitch](https://www.twitch.tv/resurexxxion) · [Nexus Mods](https://www.nexusmods.com/profile/ResurexXxion) · [Ko-fi](https://ko-fi.com/lovelessgaming)
 
