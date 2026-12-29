@@ -34,7 +34,11 @@ Ask in the [Loveless Gaming Discord](https://discord.gg/qcmgVa2Fx6). Every downl
 
 ## <img src="readme/ico-heart.png" width="28" alt=""> Good to know
 
-Everything is free to use. Please don't re-upload or modify the downloads, except [Apocrypha Setup](https://github.com/Loveless-Gaming/apocrypha-setup), which is open source (GPL-3.0). The tools are made with AI assistance (Claude), and the art was made in Google Gemini. They are fan-made: none of them is made or endorsed by the makers of the games.
+Everything is free to use. The programs and mods are open source (GPL-3.0): the [Mod Console](https://github.com/Loveless-Gaming/loveless-console), the [VEIN Manager](https://github.com/Loveless-Gaming/loveless-vein-manager), [VEIN mods](https://github.com/Loveless-Gaming/loveless-vein-mods), the [Damage Meter](https://github.com/Loveless-Gaming/loveless-damage-meter), [Terraria mods](https://github.com/Loveless-Gaming/loveless-terraria-mods), [Loveless Cheats](https://github.com/Loveless-Gaming/loveless-cheats-le1), [Mod Fixes](https://github.com/LovelessGamer/loveless-mod-fixes) and [Apocrypha Setup](https://github.com/Loveless-Gaming/apocrypha-setup). SolClient and the websites are not. The Loveless Gaming name and artwork are not part of the license.
+
+Official downloads are only here, on [lovelessgaming.com](https://lovelessgaming.com), Nexus Mods and the Steam Workshop.
+
+The tools are made with AI assistance (Claude), and the art was made in Google Gemini. They are fan-made: none of them is made or endorsed by the makers of the games.
 
 [YouTube](https://www.youtube.com/@LovelessGaming) · [Twitch](https://www.twitch.tv/lovelessgamer) · [Nexus Mods](https://www.nexusmods.com/profile/LovelessGaming) · [Ko-fi](https://ko-fi.com/lovelessgaming)
 
